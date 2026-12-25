@@ -7,4 +7,4 @@ https://modrinth.com/mod/smooth-scroll
 
 ![icon](https://github.com/SmajloSlovakian/Minecraft-Smooth-Scrolling/assets/16209307/d4bf967b-9ee0-4e94-af9c-7dc0c5a984a2)
 
-(This is a port of the original mod)
+(This is a port of the original mod, i cant code shi on my own)
